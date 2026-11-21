@@ -165,7 +165,7 @@ Make sure you have the following installed:
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git  https://github.com/boitemmie/AQueue.git
 ```
 
 Navigate into the project directory:
