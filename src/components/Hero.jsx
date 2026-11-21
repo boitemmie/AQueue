@@ -1,5 +1,9 @@
+import heroImage from "../assets/images/hero-visual.jpg"
+
 const focusRing =
   "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-700";
+
+
 
 function Hero() {
   return (
@@ -49,7 +53,7 @@ function Hero() {
         <div className="relative">
           <div className="rounded-3xl bg-teal-100 p-5 sm:p-8">
             <img
-              src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900"
+              src={heroImage}
               alt="Healthcare professional working in a modern clinical setting"
               className="w-full h-80 sm:h-[420px] object-cover rounded-2xl"
             />

@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-// One shared focus style so every link and button behaves the same for keyboard users
+
 const focusRing =
   "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-700";
 
@@ -21,7 +21,7 @@ function Navbar() {
         Skip to main content
       </a>
 
-      <header className="w-full bg-white border-b border-slate-100">
+      <header className="sticky top-0 z-50 w-full bg-white border-b border-slate-100 shadow-sm">
         <nav
           aria-label="Main navigation"
           className="max-w-7xl mx-auto px-6 py-4"
