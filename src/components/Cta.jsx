@@ -1,4 +1,4 @@
-
+import { Link } from "react-router-dom";
 const focusRing =
   "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white";
 
@@ -17,12 +17,12 @@ function CTA() {
           </p>
 
           <div className="mt-8 flex flex-col sm:flex-row justify-center gap-4">
-            <a
-              href="#patient-login"
+            <Link
+              to="patient/login"
               className={`inline-flex justify-center items-center rounded-lg bg-white px-6 py-3.5 text-sm font-semibold text-teal-800 hover:bg-teal-50 transition-colors ${focusRing}`}
             >
               Get Started
-            </a>
+            </Link>
 
             <a
               href="#how-it-works"

@@ -1,4 +1,5 @@
 import heroImage from "../assets/images/hero-visual.jpg"
+import { Link } from "react-router-dom";
 
 const focusRing =
   "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-700";
@@ -36,12 +37,12 @@ function Hero() {
               Book an Appointment
             </a>
 
-            <a
-              href="#patient-login"
+            <Link
+              to="patient/login"
               className={`inline-flex justify-center items-center rounded-lg border border-slate-300 bg-white px-6 py-3.5 text-sm font-semibold text-slate-700 hover:bg-slate-100 transition-colors ${focusRing}`}
             >
               Check Your Queue
-            </a>
+            </Link>
           </div>
 
           <p className="mt-6 text-sm text-slate-500">

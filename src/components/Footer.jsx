@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 const focusRing =
   "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-400";
 
@@ -59,9 +61,9 @@ function Footer() {
                 </a>
               </li>
               <li>
-                <a href="#patient-login" className={`rounded hover:text-teal-400 transition-colors ${focusRing}`}>
+                <Link to="patient/login" className={`rounded hover:text-teal-400 transition-colors ${focusRing}`}>
                   Patient login
-                </a>
+                </Link>
               </li>
             </ul>
           </div>

@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 
 
 const focusRing =
@@ -80,12 +81,12 @@ function Navbar() {
 
             {/* Desktop patient actions */}
             <div className="hidden md:flex items-center gap-5">
-              <a
-                href="#patient-login"
+              <Link
+                to="patient/login"
                 className={`text-sm font-semibold text-slate-700 hover:text-teal-700 transition-colors ${focusRing}`}
               >
                 Patient Login
-              </a>
+              </Link>
 
               <a
                 href="#booking"
