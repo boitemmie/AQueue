@@ -15,7 +15,8 @@ function App() {
        <Route path="/patient/register" element={<RegisterPage />} />
        <Route path="/patient/dashboard" element={<Dashboard/>}/>
        <Route path="/staff/login" element={<StaffLoginPage/>}/>
-       <Route path="/staff/receptionist" element={<RequireRole role="receptionist">
+       <Route path="/staff/receptionist" element=
+       {<RequireRole role="receptionist">
       <ReceptionistDashboard />
     </RequireRole>}/>
     </Routes>
